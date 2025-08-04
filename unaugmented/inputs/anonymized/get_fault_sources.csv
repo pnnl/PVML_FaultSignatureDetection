@@ -1,0 +1,32 @@
+fault_id,path,event_date,aggregated_descriptions,aggregated_causes
+18,/G2/S2/S1/372/GEN/1,2024-08-01,Node outage,Node outage
+7,/D2/P9/S1/338/INV/1,2024-07-18,S1/INV/1 Outage,S1/INV/1 Outage
+21,/P2/P10/S3/348/GEN/1,2024-07-01,Ball Field GEN/1 Comms Outage,Ball Field GEN/1 Comms Outage
+12,/D2/P9/S1/338/INV/8,2024-06-21,INV/8 Outage,S1/INV/8 Outage
+11,/D2/P9/S1/338/INV/8,2024-06-16,INV/8 Outage,INV/8 Outage
+3,/P15/P14/S1/349/GEN/1,2024-06-11,Comms Outage,Comms Outage
+17,/G2/S2/S1/372/GEN/1,2024-05-09,Node outage,Node outage
+16,/G2/S2/S1/372/GEN/1,2024-04-29,Node outage,Node outage
+10,/D2/P9/S1/338/INV/5,2024-04-26,INV/5 Outage,INV/5 Outage
+20,/G2/S2/S1/372/INV/9,2024-04-21,INV/9 Outage,INV/9 Outage
+9,/D2/P9/S1/338/INV/5,2024-04-09,S1/INV/5 Outage,S1/INV/5 Outage
+6,/P15/P14/S1/349/INV/2,2024-03-21,INV/2 Outage required fuse replacement.,INV/2 Outage
+19,/G2/S2/S1/372/INV/1,2024-03-03,INV/1 Outage,INV/1 Outage
+28,/P3/P11/S1/350/GEN/1,2024-02-13,Comms outage,Comms outage
+30,/P4/P13/S1/353/GEN/1,2023-11-09,Full grid outage? Worth reaching out to GMP,Grid outage?
+22,/P6/P3/S1/409/GEN/1,2023-11-06,Some spotty inverter comms at Palmer. The site has yet to show production today in both Ecosuite and SolarEdge but we did see full production yesterday on both platforms. Will continue to monitor and create an event.,Inverter level comms outage
+15,/G2/S2/S1/372/GEN/1,2023-11-05,Site comms outage starting on Sunday the 5th,Comms outage
+29,/P4/P13/S1/353/GEN/1,2023-11-02,Inv/5 Comms Outage - Confident the Unit is still producing,Inv/5 Comms Outage
+14,/G2/S2/S1/372/GEN/1,2023-10-04,Site comms outage,Site comms outage
+23,/P6/P3/S1/409/INV/1,2023-08-29,"All inverters are not communicating with the EcoSuite. Comms are in SolarEdge and we do have the meter and pyranometer in the EcoSuite. Lower priority but marked as 'high'"" so it is not skipped over in future AM checkins.""",Inverter-level Comms Outage
+2,/P15/P14/S1/349/GEN/1,2023-08-25,Comms (and Site?) Outage and cannot confirm production aside from tapping into the node.,Comms (and Site?) Outage
+13,/G2/S2/S1/372/GEN/1,2023-08-19,Node outage (and potentially site outage?),Node outage
+27,/P6/P3/S1/409/INV/9,2023-07-13,Inv/9 Outage,Inv/9 Outage
+26,/P6/P3/S1/409/INV/9,2023-06-25,Inv/9 Outage,Inv/9 Outage
+25,/P6/P3/S1/409/INV/9,2023-04-15,INV/9 Outage,INV/9 Outage
+8,/D2/P9/S1/338/INV/3,2023-03-30,INV/3,INV/3 Outage
+5,/P15/P14/S1/349/INV/2,2023-03-01,INV/2 Outage,INV/2 Outage
+1,/P15/P14/S1/349/GEN/1,2023-02-01,Inverter outage,INV/1 outage
+31,/P4/P13/S1/353/INV/1,2022-09-19,Potential outage,INV/1 outage
+24,/P6/P3/S1/409/INV/9,2022-07-04,Inverter #9 stopped producing energy after detecting a possible arc fault (error code 186). ,INV/9 outage
+4,/P15/P14/S1/349/INV/2,2022-05-23,Outage,INV/2 outage

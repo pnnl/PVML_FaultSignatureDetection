@@ -1,0 +1,16 @@
+db_params:
+  host: localhost
+  port: 5432
+  dbname: PVML
+  user: postgres
+  password: xxx                                           # Replace with your actual password
+output_dirs:
+  output: unaugmented/output/                             # Base output directory
+  feature_plots: unaugmented/output/feature_plots         # Directory for feature plots
+  data_distribution_plots: unaugmented/output/data_distribution_plots  # Directory for data distribution plots
+  logs: unaugmented/output/logs                           # Directory for logs
+  optimized_results: unaugmented/output/optimized_results    # Optimized model results location
+  no_optimized_results: unaugmented/output/no_optimized_results  # Non-optimized model results location
+  signatures: unaugmented/output/signatures               # Directory for normalized fault data and diagnostic plots
+  trained_models: unaugmented/output/trained_models       # Directory for storing trained models
+  synthetic_data: unaugmented/output/synthetic_data       # Directory for synthetic data
